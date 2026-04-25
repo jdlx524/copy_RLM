@@ -1,0 +1,14 @@
+# Core dependencies
+numpy>=1.24.0
+
+# LLM backends (install as needed)
+openai>=1.0.0              # For OpenAI API
+# transformers>=4.35.0     # For HuggingFace local models
+# torch>=2.0.0             # For HuggingFace local models
+
+# Optional: for accurate token counting
+tiktoken>=0.5.0
+
+# Optional: for MiniTorch CUDA kernels
+# numba>=0.58.0
+# pycuda>=2022.1
